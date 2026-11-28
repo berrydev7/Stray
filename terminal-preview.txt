@@ -1,0 +1,43 @@
+   
+   BMA STRAY                   V5.2.0   
+   
+     █████ █████ ████   ███  █   █      
+     ██      █   █   █ █   █  █ █       
+     █████   █   ████  █████   █        
+        ██   █   █  █  █   █   █        
+     █████   █   █   █ █   █   █        
+   
+            STRING TO ARRAY             
+   
+   Ready   ZIP converter                
+   
+ MAIN MENU 
+ Choose an operation. 
+   
+    1   CONVERT ZIP                     
+        Convert selected strings        
+   
+    2   INSPECT ZIP                     
+        Check archive integrity         
+   
+    3   SETTINGS                        
+        View string selection           
+   
+    4   HELP AND ABOUT                  
+        Get help and version info       
+   
+    5   EXTRACT STRINGS                 
+        Save strings as JSON            
+   
+    6   FIND UI STRINGS                 
+        Find text for review            
+   
+    0   EXIT                            
+        Close the application           
+   
+ Enter a number from 0 to 6. 
+ Press Ctrl+C to cancel. 
+   
+ Made by Berry Mod Apk 
+   
+  Select a menu :
