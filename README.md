@@ -25,7 +25,7 @@ No manual archive extraction is required. Original archive entry names and non-S
 
 <div align="center">
 <img src="assets/terminal.png" width="440" alt="Actual Stray terminal menu captured at 40 columns">
-<br><sub>Actual terminal capture from v5.1.0, showing the Industrial Amber interface. Menu wording has since been refined.</sub>
+<br><sub>Actual terminal capture from v5.3.0, showing the Industrial Amber interface. Menu wording has since been refined.</sub>
 </div>
 
 ## Features
